@@ -8,7 +8,7 @@ not only whitespace.
 import os
 import sys
 
-ENTRY = "My phone died mid-argument, so I won \u2014 turns out the best comeback is 0% battery."
+ENTRY = "My phone died mid-argument, so I won \u2014 the best comeback is 0% battery."
 
 
 def main() -> int:
